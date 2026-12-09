@@ -6,11 +6,18 @@ This project focuses on analyzing IKEA sales performance and customer purchasing
 
 -- Dashboard Preview --
 
-- Business Overview 
-![IKEA Business Overview](Screenshots/IKEA_Business_Overview.png)
+ 1. Business Overview
+![IKEA Business Overview](IKEA_Business_Overview.png)
 
-- RFM Analysis 
-![IKEA RFM Analysis](Screenshots/IKEA_RFM_Analysis.png)
+ 2. RFM Analysis
+![IKEA RFM Analysis](IKEA_RFM_Analysis.png)
+
+ 3. Customer Segmentation
+![IKEA Customer Segmentation](IKEA_Customer_Segmentation.png)
+
+ 4. RFM Country Analysis
+![IKEA RFM Country Analysis](IKEA_RFM_Country_Analysis.png)
+
 
 -- Key Features --
 
