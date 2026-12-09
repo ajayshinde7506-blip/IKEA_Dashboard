@@ -1,11 +1,47 @@
-### IKEA Sales & RFM Customer Analysis Dashboard | Power BI
+-- IKEA Sales & RFM Customer Analysis | Power BI --
 
- Developed an interactive Power BI dashboard to analyze IKEA sales performance and customer purchasing behavior.
- Created a Business Overview dashboard with KPIs such as Total Customers, Total Revenue, Churned %, and Average Customer Value.
- Analyzed revenue trends across months, quarters, countries, and customer segments.
- Implemented RFM Analysis to segment customers into groups such as Champions, Loyal, At Risk, Needs Attention, and Lost.
- Visualized customer distribution, revenue contribution, average customer value, and churn trends.
- Used interactive slicers and visualizations to explore business performance and generate meaningful customer insights.
- 
- Dataset
- The original dataset is approximately 100 MB and is not included due to GitHub file size limitations. A sample CSV containing 1,250 rows is provided for reference.   The analysis was performed using the original dataset.
+-- Project Overview --
+
+This project focuses on analyzing IKEA sales performance and customer purchasing behavior using Microsoft Power BI. It includes an interactive Business Overview dashboard and an RFM Analysis dashboard to understand revenue trends, customer segments, and churn patterns.
+
+-- Dashboard Preview --
+
+- Business Overview 
+![IKEA Business Overview](Screenshots/IKEA_Business_Overview.png)
+
+- RFM Analysis 
+![IKEA RFM Analysis](Screenshots/IKEA_RFM_Analysis.png)
+
+-- Key Features --
+
+- KPI tracking for Total Customers, Total Revenue, Churned Percentage, and Average Customer Value.
+- Revenue analysis across months, quarters, years, and countries.
+- RFM-based customer segmentation.
+- Customer classification into Champions, Loyal, At Risk, Needs Attention, and Lost segments.
+- Recency-based customer churn analysis.
+- Interactive slicers for Month, Quarter, Year, Country, Customer Segment, and Churn Status.
+
+-- Tools & Technologies --
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modeling
+- Data Visualization
+- RFM Analysis
+
+-- Project Files --
+
+- Power BI Dashboard (.pbix)
+- Dashboard Screenshots
+- Project Documentation (PDF)
+- Sample Dataset (CSV)
+
+-- Dataset Information --
+
+The original dataset is approximately 100 MB and is not included due to GitHub file size limitations. A sample CSV containing 1,250 rows is provided for reference. The analysis was performed using the original dataset.
+
+-- Objective --
+
+To analyze sales performance, understand customer purchasing behavior, identify valuable customer segments, and gain insights into customer churn through interactive Power BI dashboards.
+
